@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Jenu-Gumpu</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="grading_tool">Grading Tool</string>
+    <string name="total_collective_stock">Total Collective Stock</string>
+    <string name="harvest_log">Harvest Log</string>
+    <string name="batch_id">Batch ID: %s</string>
+    <string name="quantity_kg">Quantity: %s kg</string>
+    <string name="floral_source">Floral Source: %s</string>
+    <string name="honey_grading_guide">Honey Grading Guide</string>
+    <string name="moisture_check">Moisture Check</string>
+    <string name="color_check">Color Check</string>
+    <string name="filtering_costs">Filtering Costs</string>
+    <string name="estimated_earnings">Estimated Earnings: %s</string>
+    <string name="calculate_profit">Calculate Profit</string>
+</resources>

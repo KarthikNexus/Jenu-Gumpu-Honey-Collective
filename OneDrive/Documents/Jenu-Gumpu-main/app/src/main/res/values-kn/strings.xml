@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ಜೇನು-ಗುಂಪು</string>
+    <string name="dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="grading_tool">ಗ್ರೇಡಿಂಗ್ ಸಾಧನ</string>
+    <string name="total_collective_stock">ಒಟ್ಟು ಸಾಮೂಹಿಕ ಸ್ಟಾಕ್</string>
+    <string name="harvest_log">ಕೊಯ್ಲು ಲಾಗ್</string>
+    <string name="batch_id">ಬ್ಯಾಚ್ ಐಡಿ: %s</string>
+    <string name="quantity_kg">ಪ್ರಮಾಣ: %s ಕೆಜಿ</string>
+    <string name="floral_source">ಹೂವಿನ ಮೂಲ: %s</string>
+    <string name="honey_grading_guide">ಜೇನುತುಪ್ಪ ಗ್ರೇಡಿಂಗ್ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="moisture_check">ತೇವಾಂಶ ಪರೀಕ್ಷೆ</string>
+    <string name="color_check">ಬಣ್ಣ ಪರೀಕ್ಷೆ</string>
+    <string name="filtering_costs">ಶೋಧನೆ ವೆಚ್ಚಗಳು</string>
+    <string name="estimated_earnings">ಅಂದಾಜು ಗಳಿಕೆ: %s</string>
+    <string name="calculate_profit">ಲಾಭವನ್ನು ಲೆಕ್ಕಹಾಕಿ</string>
+</resources>
